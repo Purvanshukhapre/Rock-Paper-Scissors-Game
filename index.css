@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  background-color: #121212;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game {
+  border: 2px solid #fff;
+  border-radius: 15px;
+  padding: 30px;
+  width: 90%;
+  max-width: 600px;
+  background: #1e1e1e;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.head h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.score-cont {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+.score {
+  background-color: #fff;
+  color: #000;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bottom-cont {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+}
+
+.choice {
+  background-color: #333;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.choice:hover {
+  border-color: #00bcd4;
+  background-color: #444;
+}
+
+.choice h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+#result {
+  margin-top: 30px;
+  font-size: 24px;
+  font-weight: bold;
+}
